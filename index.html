@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miguel Fonceca | Desarrollador Full Stack</title>
+<meta name="description" content="Portafolio de Miguel Fonceca, desarrollador Full Stack en Colombia: Java, Python, JavaScript, MySQL y automatización con n8n.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Miguel Fonceca · Desarrollador Full Stack">
+<meta property="og:description" content="Java, Python, JavaScript, MySQL y automatización con n8n. Conoce mis proyectos.">
+<meta property="og:image" content="https://miguelfonck.github.io/assets/img/og-image.png">
+<meta property="og:url" content="https://miguelfonck.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"><i></i><i></i></div>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio"><i>MF</i>Miguel Fonceca</a>
+    <ul>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="inicio" class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="hello"><span class="pulse"></span>Disponible para trabajar</span>
+        <h1><span class="line"><span>Miguel</span></span><span class="line"><span class="gold-text">Fonceca</span></span></h1>
+        <p class="typed" aria-label="Desarrollador Full Stack"><span id="typed"></span><span class="caret"></span></p>
+        <p class="lead">Construyo sistemas que modelan procesos reales de negocio: del esquema de base de datos a la interfaz que usa el cliente.</p>
+        <div class="actions">
+          <a class="btn gold" href="#proyectos">Ver proyectos</a>
+          <a class="btn outline" href="assets/cv/CV-Miguel-Fonceca.pdf" download="CV-Miguel-Fonceca.pdf">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>Descargar CV</a>
+        </div>
+      </div>
+      <div class="photo photo-in">
+        <img id="me" src="assets/img/miguel-fonceca.jpg" width="420" height="525" alt="Miguel Fonceca con blazer azul y brazos cruzados">
+        <div class="chip c1"><b>4</b>proyectos destacados</div>
+        <div class="chip c2"><b>C1</b>inglés</div>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span></span></div>
+  </div>
+</header>
+
+<section id="capas">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>Full stack de punta a punta</h2>
+      <span class="bar"></span>
+      <p>Cada capa del stack tiene un proyecto que la respalda.</p>
+    </div>
+    <div class="layers">
+      <a class="layer-card reveal" style="--d:0s" href="#p-db"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><strong>Datos</strong><span>MySQL: triggers, roles y eventos</span></a>
+      <a class="layer-card reveal" style="--d:.1s" href="#p-erp"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></div><strong>Backend</strong><span>Java: transacciones, MVC y DAO</span></a>
+      <a class="layer-card reveal" style="--d:.2s" href="#p-n8n"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 12h4l5-5M11.5 12l5 5"/></svg></div><strong>Automatización</strong><span>n8n: webhooks y PostgreSQL</span></a>
+      <a class="layer-card reveal" style="--d:.3s" href="#p-exam"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M3 9h18"/></svg></div><strong>Interfaz</strong><span>JavaScript: roles, CRUD e interfaz</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="sobre-mi">
+  <div class="wrap">
+    <div class="head reveal"><h2>Sobre mí</h2><span class="bar"></span></div>
+    <div class="about2">
+      <div class="intro-card reveal">
+        <span class="tag">Quién soy</span>
+        <p class="big">Soy desarrollador de software en formación en Campuslands, Floridablanca. Me interesa la lógica que hay detrás de un negocio: cómo se mueve un inventario, cómo se valida una venta, cómo se automatiza una solicitud.</p>
+        <p>Trabajo con Java y MySQL en el backend, con JavaScript, HTML y CSS en el frontend, y uso n8n para conectar sistemas. Trabajo con Git, GitHub y Scrum. Busco mi primera oportunidad profesional en un equipo donde pueda aportar código limpio y seguir creciendo.</p>
+        <h3>Lo que me define</h3>
+        <ul class="soft">
+          <li>Compromiso</li><li>Comunicación</li><li>Liderazgo</li><li>Disciplina</li><li>Proactividad</li><li>Resiliencia</li>
+        </ul>
+      </div>
+      <div class="edu-card reveal" style="--d:.12s">
+        <span class="tag">Formación</span>
+        <ol class="timeline">
+          <li><span class="when">En curso</span><b>Técnico laboral en desarrollo de software</b><small>Campuslands, Floridablanca</small></li>
+          <li><span class="when">En curso</span><b>Curso de francés</b><small>Academia de Idiomas Smart</small></li>
+          <li><span class="when">2025</span><b>Curso de inglés</b><small>Academia de Idiomas Smart</small></li>
+          <li><span class="when">2023</span><b>Bachiller</b><small>Colegio Niño Jesús de Praga</small></li>
+        </ol>
+      </div>
+    </div>
+    <div class="langs">
+      <div class="lang reveal" style="--d:0s"><span>Español</span><b class="gold-text">Nativo</b><i style="--w:100%"></i></div>
+      <div class="lang reveal" style="--d:.1s"><span>Inglés</span><b class="gold-text">C1</b><i style="--w:85%"></i></div>
+      <div class="lang reveal" style="--d:.2s"><span>Francés</span><b class="gold-text">A1</b><i style="--w:20%"></i></div>
+      <div class="lang reveal" style="--d:.3s"><span>Modalidad</span><b class="gold-text">Remoto o híbrido</b><i style="--w:100%"></i></div>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>Proyectos destacados</h2>
+      <span class="bar"></span>
+      <p>Cuatro proyectos elegidos por su complejidad. Cada uno resuelve un problema concreto de un negocio.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal" id="p-erp"><div class="card-in">
+        <div class="preview"><svg class="anim" viewBox="0 0 800 400" role="img" aria-label="Animación: el ERP elige el lote que vence primero, aplica descuento y genera la factura con código QR" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <radialGradient id="glow-erp" cx="80%" cy="0%" r="90%"><stop offset="0" stop-color="#D4AF37" stop-opacity=".18"/><stop offset="1" stop-color="#D4AF37" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gg-erp" x1="0" x2="1"><stop offset="0" stop-color="#9C7A2B"/><stop offset=".5" stop-color="#F3DE9A"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>
+</defs>
+<style>
+.e-t{font:500 13px Montserrat,sans-serif;fill:#8F897C}
+.e-n{font:600 16px Montserrat,sans-serif;fill:#F7F4EC}
+.e-s{font:500 13px Montserrat,sans-serif;fill:#8F897C}
+.e-row{transform-box:fill-box;animation:eRow 7s infinite both}
+.e-r2{animation-delay:.25s}.e-r3{animation-delay:.5s}
+@keyframes eRow{0%{opacity:0;transform:translateX(-14px)}10%,92%{opacity:1;transform:none}100%{opacity:0}}
+.e-pick{animation:ePick 7s infinite both}
+@keyframes ePick{0%,18%{opacity:0}24%,92%{opacity:1}100%{opacity:0}}
+.e-badge{transform-box:fill-box;transform-origin:center;animation:eBadge 7s infinite both}
+@keyframes eBadge{0%,26%{opacity:0;transform:scale(.4)}32%,92%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.e-arrow{stroke-dasharray:120;animation:eArrow 7s infinite both}
+@keyframes eArrow{0%,34%{stroke-dashoffset:120}44%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.e-inv{transform-box:fill-box;animation:eInv 7s infinite both}
+@keyframes eInv{0%,42%{opacity:0;transform:translateX(30px)}52%,92%{opacity:1;transform:none}100%{opacity:0}}
+.e-qr rect{animation:eQr 7s infinite both}
+@keyframes eQr{0%,55%{opacity:0}62%,92%{opacity:1}100%{opacity:0}}
+.e-stock{transform-box:fill-box;transform-origin:left;animation:eStock 7s infinite both}
+@keyframes eStock{0%,40%{transform:scaleX(1)}55%,100%{transform:scaleX(.62)}}
+</style>
+<rect width="800" height="400" fill="#0A0A0A"/>
+<rect width="800" height="400" fill="url(#glow-erp)"/>
+<rect x="28" y="24" width="744" height="352" rx="16" fill="#141414" stroke="#3A3220"/>
+<circle cx="56" cy="50" r="6" fill="#D4AF37"/><circle cx="76" cy="50" r="6" fill="#9C7A2B"/><circle cx="96" cy="50" r="6" fill="#F3DE9A" opacity=".6"/>
+<line x1="28" y1="74" x2="772" y2="74" stroke="#3A3220"/>
+
+<text x="400" y="55" text-anchor="middle" class="e-t">frescura-total-erp</text>
+<text x="60" y="104" class="e-t">Lotes ordenados por vencimiento (FEFO)</text>
+<g class="e-row"><rect x="60" y="118" width="400" height="50" rx="10" fill="#1B1B1B"/><text x="82" y="149" class="e-n">Leche entera</text><text x="440" y="149" text-anchor="end" class="e-s">vence en 2 días</text></g>
+<g class="e-row e-r2"><rect x="60" y="178" width="400" height="50" rx="10" fill="#1B1B1B"/><text x="82" y="209" class="e-n">Queso campesino</text><text x="440" y="209" text-anchor="end" class="e-s">vence en 5 días</text></g>
+<g class="e-row e-r3"><rect x="60" y="238" width="400" height="50" rx="10" fill="#1B1B1B"/><text x="82" y="269" class="e-n">Yogur natural</text><text x="440" y="269" text-anchor="end" class="e-s">vence en 9 días</text></g>
+<rect class="e-pick" x="60" y="118" width="400" height="50" rx="10" fill="none" stroke="#D4AF37" stroke-width="2"/>
+<g class="e-badge"><rect x="300" y="105" width="62" height="26" rx="13" fill="#D4AF37"/><text x="331" y="123" text-anchor="middle" style="font:700 13px Montserrat,sans-serif;fill:#0A0A0A">-50 %</text></g>
+<path class="e-arrow" d="M462 143 C 500 143, 490 150, 520 150" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+<g class="e-inv">
+  <rect x="520" y="96" width="222" height="250" rx="12" fill="#1B1B1B" stroke="#3A3220"/>
+  <text x="540" y="126" class="e-n">Factura</text>
+  <rect x="540" y="142" width="150" height="8" rx="4" fill="#2A2A2A"/><rect x="540" y="160" width="110" height="8" rx="4" fill="#2A2A2A"/>
+  <text x="540" y="200" class="e-s">Total con IVA</text>
+  <text x="540" y="228" style="font:700 22px Montserrat,sans-serif" fill="url(#gg-erp)">$ 48.200</text>
+  <g class="e-qr"><rect x="622" y="258" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.00s"/><rect x="632" y="258" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.05s"/><rect x="642" y="258" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.10s"/><rect x="652" y="258" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.15s"/><rect x="672" y="258" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.25s"/><rect x="682" y="258" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.00s"/><rect x="622" y="268" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.05s"/><rect x="632" y="268" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.10s"/><rect x="642" y="268" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.15s"/><rect x="662" y="268" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.25s"/><rect x="672" y="268" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.00s"/><rect x="682" y="268" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.05s"/><rect x="622" y="278" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.10s"/><rect x="642" y="278" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.20s"/><rect x="652" y="278" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.25s"/><rect x="662" y="278" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.00s"/><rect x="672" y="278" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.05s"/><rect x="682" y="278" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.10s"/><rect x="632" y="288" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.20s"/><rect x="642" y="288" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.25s"/><rect x="682" y="288" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.15s"/><rect x="632" y="298" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.25s"/><rect x="652" y="298" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.05s"/><rect x="662" y="298" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.10s"/><rect x="672" y="298" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.15s"/><rect x="682" y="298" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.20s"/><rect x="622" y="308" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.25s"/><rect x="632" y="308" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.00s"/><rect x="652" y="308" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.10s"/><rect x="682" y="308" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.25s"/><rect x="622" y="318" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.00s"/><rect x="632" y="318" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.05s"/><rect x="652" y="318" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.15s"/><rect x="662" y="318" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.20s"/><rect x="672" y="318" width="8.5" height="8.5" rx="1" fill="#D4AF37" style="animation-delay:0.25s"/></g>
+  <text x="540" y="300" class="e-s">CUFE</text><rect x="540" y="310" width="66" height="6" rx="3" fill="#2A2A2A"/>
+</g>
+<text x="60" y="322" class="e-t">Stock disponible</text>
+<rect x="60" y="334" width="400" height="10" rx="5" fill="#1B1B1B"/>
+<rect class="e-stock" x="60" y="334" width="320" height="10" rx="5" fill="url(#gg-erp)"/>
+
+</svg></div><!--/preview-->
+        <div class="top">
+          <div><span class="tag">Backend y datos</span><h3>Frescura Total ERP</h3></div>
+          <div class="stat"><b class="gold-text" data-count="22">0</b><small>tablas</small></div>
+        </div>
+        <p class="desc">ERP de consola para una bodega de alimentos que controla la mercancía desde el proveedor hasta el cliente.</p>
+        <ul class="details">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><div><b>Problema: </b><span>se vendían tarde los lotes que vencen primero y no había trazabilidad del producto.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg><div><b>Solución: </b><span>venta por FEFO, 50 % de descuento a lotes por vencer y facturas simuladas con CUFE y código QR.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><div><b>Mi rol: </b><span>diseño y desarrollo completos, 46 clases con MVC, DAO y transacciones con rollback.</span></div></li>
+        </ul>
+        <ul class="chips"><li>Java 17</li><li>Maven</li><li>MySQL 8</li><li>JDBC</li><li>ZXing</li></ul>
+        <div class="links"><a href="https://github.com/MiguelFonck/Proyecto-ERP-para-la-Bodega-de-Alimentos-Frescura-Total-" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Ver código</a></div>
+      </div></article>
+
+      <article class="card reveal" style="--d:.12s" id="p-exam"><div class="card-in">
+        <div class="preview"><svg class="anim" viewBox="0 0 800 400" role="img" aria-label="Animación: examen con temporizador, selección de respuesta y calificación automática" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <radialGradient id="glow-exam" cx="80%" cy="0%" r="90%"><stop offset="0" stop-color="#D4AF37" stop-opacity=".18"/><stop offset="1" stop-color="#D4AF37" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gg-exam" x1="0" x2="1"><stop offset="0" stop-color="#9C7A2B"/><stop offset=".5" stop-color="#F3DE9A"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>
+</defs>
+<style>
+.x-t{font:500 14px Montserrat,sans-serif;fill:#8F897C}
+.x-l{font:700 14px Montserrat,sans-serif;fill:#D4AF37}
+.x-ring{stroke-dasharray:440;animation:xRing 7s linear infinite}
+@keyframes xRing{from{stroke-dashoffset:0}to{stroke-dashoffset:440}}
+.x-sel{transform-box:view-box;animation:xSel 7s infinite both}
+@keyframes xSel{0%,12%{opacity:0;transform:translateY(0)}16%,30%{opacity:1;transform:translateY(0)}38%,92%{opacity:1;transform:translateY(64px)}100%{opacity:0;transform:translateY(64px)}}
+.x-ok{animation:xOk 7s infinite both}
+@keyframes xOk{0%,44%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
+.x-score{transform-box:fill-box;transform-origin:center;animation:xScore 7s infinite both}
+@keyframes xScore{0%,58%{opacity:0;transform:scale(.5)}66%,92%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.x-bar{transform-box:fill-box;transform-origin:left;animation:xBar 7s infinite both}
+@keyframes xBar{0%{transform:scaleX(0)}12%,100%{transform:scaleX(1)}}
+</style>
+<rect width="800" height="400" fill="#0A0A0A"/>
+<rect width="800" height="400" fill="url(#glow-exam)"/>
+<rect x="28" y="24" width="744" height="352" rx="16" fill="#141414" stroke="#3A3220"/>
+<circle cx="56" cy="50" r="6" fill="#D4AF37"/><circle cx="76" cy="50" r="6" fill="#9C7A2B"/><circle cx="96" cy="50" r="6" fill="#F3DE9A" opacity=".6"/>
+<line x1="28" y1="74" x2="772" y2="74" stroke="#3A3220"/>
+
+<text x="400" y="55" text-anchor="middle" class="x-t">acme-exam</text>
+<circle cx="170" cy="218" r="70" fill="none" stroke="#252525" stroke-width="12"/>
+<circle class="x-ring" cx="170" cy="218" r="70" fill="none" stroke="url(#gg-exam)" stroke-width="12" stroke-linecap="round" transform="rotate(-90 170 218)"/>
+<text x="170" y="214" text-anchor="middle" style="font:800 28px Montserrat,sans-serif;fill:#F7F4EC">Acme</text>
+<text x="170" y="240" text-anchor="middle" class="x-t">Tiempo</text>
+<text x="300" y="112" class="x-t">Pregunta 3 de 10</text>
+<rect class="x-bar" x="300" y="126" width="420" height="12" rx="6" fill="#2E2A20"/>
+<rect class="x-bar" x="300" y="148" width="280" height="12" rx="6" fill="#262219"/>
+<g><rect x="300" y="180" width="420" height="50" rx="10" fill="#1B1B1B" stroke="#2A2A2A"/><circle cx="328" cy="205" r="13" fill="none" stroke="#9C7A2B"/><text x="328" y="210" text-anchor="middle" class="x-l">A</text><rect x="354" y="200" width="220" height="10" rx="5" fill="#2E2E2E"/></g>
+<g><rect x="300" y="244" width="420" height="50" rx="10" fill="#1B1B1B" stroke="#2A2A2A"/><circle cx="328" cy="269" r="13" fill="none" stroke="#9C7A2B"/><text x="328" y="274" text-anchor="middle" class="x-l">B</text><rect x="354" y="264" width="280" height="10" rx="5" fill="#2E2E2E"/></g>
+<g><rect x="300" y="308" width="420" height="50" rx="10" fill="#1B1B1B" stroke="#2A2A2A"/><circle cx="328" cy="333" r="13" fill="none" stroke="#9C7A2B"/><text x="328" y="338" text-anchor="middle" class="x-l">C</text><rect x="354" y="328" width="180" height="10" rx="5" fill="#2E2E2E"/></g>
+<rect class="x-sel" x="300" y="180" width="420" height="50" rx="10" fill="none" stroke="#D4AF37" stroke-width="2"/>
+<g class="x-ok"><circle cx="328" cy="269" r="13" fill="#D4AF37"/><path d="M321 269 l5 5 l9 -10" fill="none" stroke="#0A0A0A" stroke-width="3" stroke-linecap="round"/></g>
+<g class="x-score"><rect x="96" y="310" width="148" height="40" rx="20" fill="url(#gg-exam)"/><text x="170" y="336" text-anchor="middle" style="font:700 15px Montserrat,sans-serif;fill:#0A0A0A">9/10 Aprobado</text></g>
+
+</svg></div><!--/preview-->
+        <div class="top">
+          <div><span class="tag">Interfaz</span><h3>AcmeExam</h3></div>
+          <div class="stat"><b class="gold-text" data-count="10">0</b><small>vistas</small></div>
+        </div>
+        <p class="desc">Plataforma web para crear, presentar y calificar exámenes, con panel administrativo y vista pública.</p>
+        <ul class="details">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><div><b>Problema: </b><span>los docentes crean, aplican y califican exámenes a mano, y revisar resultados toma horas.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg><div><b>Solución: </b><span>exámenes con preguntas dinámicas y tiempo límite, presentación sin registro y calificación automática.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><div><b>Mi rol: </b><span>desarrollé las 10 vistas, el control de acceso por 3 roles, la recuperación de cuenta y la capa de almacenamiento.</span></div></li>
+        </ul>
+        <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript ES6+</li><li>LocalStorage</li></ul>
+        <div class="links"><a href="https://github.com/MiguelFonck/Proyecto-js" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Ver código</a><span class="soon">Demo pronto</span></div>
+      </div></article>
+
+      <article class="card reveal" id="p-n8n"><div class="card-in">
+        <div class="preview"><svg class="anim" viewBox="0 0 800 400" role="img" aria-label="Animación: la solicitud viaja del formulario al webhook, se clasifica y se guarda en PostgreSQL y Google Sheets" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <radialGradient id="glow-n8n" cx="80%" cy="0%" r="90%"><stop offset="0" stop-color="#D4AF37" stop-opacity=".18"/><stop offset="1" stop-color="#D4AF37" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gg-n8n" x1="0" x2="1"><stop offset="0" stop-color="#9C7A2B"/><stop offset=".5" stop-color="#F3DE9A"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>
+</defs>
+<style>
+.n-t{font:500 14px Montserrat,sans-serif;fill:#8F897C}
+.n-l{font:600 13px Montserrat,sans-serif;fill:#F7F4EC}
+.n-node{transform-box:fill-box;transform-origin:center;animation:nNode 7s infinite both}
+@keyframes nNode{0%{opacity:0;transform:scale(.7)}8%,94%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.n-line{stroke-dasharray:6 7;animation:nDash 1.2s linear infinite}
+@keyframes nDash{to{stroke-dashoffset:-26}}
+.n-ticket{transform-box:fill-box;transform-origin:center;animation:nTicket 7s infinite both}
+@keyframes nTicket{0%,60%{opacity:0;transform:translateY(10px)}68%,92%{opacity:1;transform:none}100%{opacity:0}}
+</style>
+<rect width="800" height="400" fill="#0A0A0A"/>
+<rect width="800" height="400" fill="url(#glow-n8n)"/>
+<rect x="28" y="24" width="744" height="352" rx="16" fill="#141414" stroke="#3A3220"/>
+<circle cx="56" cy="50" r="6" fill="#D4AF37"/><circle cx="76" cy="50" r="6" fill="#9C7A2B"/><circle cx="96" cy="50" r="6" fill="#F3DE9A" opacity=".6"/>
+<line x1="28" y1="74" x2="772" y2="74" stroke="#3A3220"/>
+<text x="400" y="55" text-anchor="middle" class="n-t">n8n: gestión de turnos</text><path id="p1" d="M146 215 L234 215" fill="none" stroke="#3A3220" stroke-width="2"/><path class="n-line" d="M146 215 L234 215" fill="none" stroke="#9C7A2B" stroke-width="2"/><path id="p2" d="M306 215 L394 215" fill="none" stroke="#3A3220" stroke-width="2"/><path class="n-line" d="M306 215 L394 215" fill="none" stroke="#9C7A2B" stroke-width="2"/><path id="p3" d="M466 215 C 530 215, 540 140, 604 140" fill="none" stroke="#3A3220" stroke-width="2"/><path class="n-line" d="M466 215 C 530 215, 540 140, 604 140" fill="none" stroke="#9C7A2B" stroke-width="2"/><path id="p4" d="M466 215 C 530 215, 540 290, 604 290" fill="none" stroke="#3A3220" stroke-width="2"/><path class="n-line" d="M466 215 C 530 215, 540 290, 604 290" fill="none" stroke="#9C7A2B" stroke-width="2"/><g class="n-node" style="animation-delay:0.00s"><rect x="74" y="179" width="72" height="72" rx="16" fill="#1B1B1B" stroke="#D4AF37" stroke-opacity=".55"/><rect x="96" y="199" width="28" height="32" rx="4" fill="none" stroke="#D4AF37" stroke-width="2"/><line x1="102" y1="209" x2="118" y2="209" stroke="#D4AF37" stroke-width="2"/><line x1="102" y1="217" x2="118" y2="217" stroke="#D4AF37" stroke-width="2"/><line x1="102" y1="225" x2="112" y2="225" stroke="#D4AF37" stroke-width="2"/><text x="110" y="275" text-anchor="middle" class="n-l">Formulario</text></g><g class="n-node" style="animation-delay:0.12s"><rect x="234" y="179" width="72" height="72" rx="16" fill="#1B1B1B" stroke="#D4AF37" stroke-opacity=".55"/><path d="M260 225 a8 8 0 1 1 8 -12 l8 14 M282 223 a8 8 0 1 1 -10 -12" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/><text x="270" y="275" text-anchor="middle" class="n-l">Webhook</text></g><g class="n-node" style="animation-delay:0.24s"><rect x="394" y="179" width="72" height="72" rx="16" fill="#1B1B1B" stroke="#D4AF37" stroke-opacity=".55"/><path d="M430 199 L446 215 L430 231 L414 215 Z" fill="none" stroke="#D4AF37" stroke-width="2.5"/><text x="430" y="275" text-anchor="middle" class="n-l">Clasificar</text></g><g class="n-node" style="animation-delay:0.36s"><rect x="604" y="104" width="72" height="72" rx="16" fill="#1B1B1B" stroke="#D4AF37" stroke-opacity=".55"/><ellipse cx="640" cy="130" rx="14" ry="5" fill="none" stroke="#D4AF37" stroke-width="2"/><path d="M626 130 v20 a14 5 0 0 0 28 0 v-20 M626 140 a14 5 0 0 0 28 0" fill="none" stroke="#D4AF37" stroke-width="2"/><text x="640" y="200" text-anchor="middle" class="n-l">PostgreSQL</text></g><g class="n-node" style="animation-delay:0.48s"><rect x="604" y="254" width="72" height="72" rx="16" fill="#1B1B1B" stroke="#D4AF37" stroke-opacity=".55"/><rect x="626" y="276" width="28" height="28" rx="3" fill="none" stroke="#D4AF37" stroke-width="2"/><line x1="626" y1="286" x2="654" y2="286" stroke="#D4AF37" stroke-width="2"/><line x1="626" y1="295" x2="654" y2="295" stroke="#D4AF37" stroke-width="2"/><line x1="638" y1="276" x2="638" y2="304" stroke="#D4AF37" stroke-width="2"/><text x="640" y="350" text-anchor="middle" class="n-l">Google Sheets</text></g><circle r="6" fill="#F3DE9A" opacity="0"><animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.000;0.171;1" calcMode="linear"><mpath href="#p1"/></animateMotion><animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.000;0.007;0.164;0.171;1"/></circle><circle r="6" fill="#F3DE9A" opacity="0"><animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.171;0.343;1" calcMode="linear"><mpath href="#p2"/></animateMotion><animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.171;0.179;0.336;0.343;1"/></circle><circle r="6" fill="#F3DE9A" opacity="0"><animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.343;0.543;1" calcMode="linear"><mpath href="#p3"/></animateMotion><animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.343;0.350;0.536;0.543;1"/></circle><circle r="6" fill="#F3DE9A" opacity="0"><animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.343;0.543;1" calcMode="linear"><mpath href="#p4"/></animateMotion><animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.343;0.350;0.536;0.543;1"/></circle><g class="n-ticket"><rect x="300" y="300" width="200" height="44" rx="22" fill="url(#gg-n8n)"/><text x="400" y="328" text-anchor="middle" style="font:700 15px Montserrat,sans-serif;fill:#0A0A0A">Ticket #T-0142</text></g>
+</svg></div><!--/preview-->
+        <div class="top">
+          <div><span class="tag">Automatización</span><h3>Barbería: turnos automatizados</h3></div>
+          <div class="stat"><b class="gold-text" data-count="10">0</b><small>nodos</small></div>
+        </div>
+        <p class="desc">Formulario web conectado a un flujo de automatización que gestiona turnos de principio a fin.</p>
+        <ul class="details">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><div><b>Problema: </b><span>las solicitudes de turnos, reprogramaciones y cancelaciones llegaban por canales distintos y se perdían.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg><div><b>Solución: </b><span>webhook en n8n que clasifica cada solicitud, genera un ticket y lo guarda en PostgreSQL y Google Sheets.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><div><b>Mi rol: </b><span>construí el frontend con validación y diseñé el flujo completo con enrutamiento por tipo de solicitud.</span></div></li>
+        </ul>
+        <ul class="chips"><li>JavaScript</li><li>n8n</li><li>Webhooks</li><li>PostgreSQL</li><li>Google Sheets API</li></ul>
+        <div class="links"><a href="https://github.com/MiguelFonck/Peluqueria-N8N" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Ver código</a><span class="soon">Demo pronto</span></div>
+      </div></article>
+
+      <article class="card reveal" style="--d:.12s" id="p-db"><div class="card-in">
+        <div class="preview"><svg class="anim" viewBox="0 0 800 400" role="img" aria-label="Animación: un trigger registra el cambio de precio en la tabla de auditoría" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <radialGradient id="glow-db" cx="80%" cy="0%" r="90%"><stop offset="0" stop-color="#D4AF37" stop-opacity=".18"/><stop offset="1" stop-color="#D4AF37" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gg-db" x1="0" x2="1"><stop offset="0" stop-color="#9C7A2B"/><stop offset=".5" stop-color="#F3DE9A"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>
+</defs>
+<style>
+.d-t{font:500 14px Montserrat,sans-serif;fill:#8F897C}
+.d-h{font:700 13px Montserrat,sans-serif;fill:#D4AF37}
+.d-c{font:500 14px Montserrat,sans-serif;fill:#F7F4EC}
+.d-old{animation:dOld 7s infinite both}
+@keyframes dOld{0%,30%{opacity:1}36%,100%{opacity:0}}
+.d-new{animation:dNew 7s infinite both}
+@keyframes dNew{0%,34%{opacity:0}40%,100%{opacity:1}}
+.d-flash{animation:dFlash 7s infinite both}
+@keyframes dFlash{0%,30%{opacity:0}36%{opacity:.9}60%,100%{opacity:0}}
+.d-bolt{transform-box:fill-box;transform-origin:center;animation:dBolt 7s infinite both}
+@keyframes dBolt{0%,36%{opacity:0;transform:scale(.4)}42%,56%{opacity:1;transform:scale(1)}62%,100%{opacity:0}}
+.d-log{transform-box:fill-box;animation:dLog 7s infinite both}
+@keyframes dLog{0%,46%{opacity:0;transform:translateY(-10px)}54%,94%{opacity:1;transform:none}100%{opacity:0}}
+.d-hand{transform-origin:690px 112px;animation:dHand 4s linear infinite}
+@keyframes dHand{to{transform:rotate(360deg)}}
+</style>
+<rect width="800" height="400" fill="#0A0A0A"/>
+<rect width="800" height="400" fill="url(#glow-db)"/>
+<rect x="28" y="24" width="744" height="352" rx="16" fill="#141414" stroke="#3A3220"/>
+<circle cx="56" cy="50" r="6" fill="#D4AF37"/><circle cx="76" cy="50" r="6" fill="#9C7A2B"/><circle cx="96" cy="50" r="6" fill="#F3DE9A" opacity=".6"/>
+<line x1="28" y1="74" x2="772" y2="74" stroke="#3A3220"/>
+<text x="400" y="55" text-anchor="middle" class="d-t">ecommerce_db</text><text x="60" y="104" class="d-t">Tabla productos</text><rect x="60" y="116" width="400" height="38" rx="8" fill="#211D12"/><text x="80" y="140" class="d-h">id</text><text x="150" y="140" class="d-h">nombre</text><text x="440" y="140" text-anchor="end" class="d-h">precio</text><rect x="60" y="160" width="400" height="38" rx="8" fill="#1B1B1B"/><text x="80" y="184" class="d-c">101</text><text x="150" y="184" class="d-c">Audífonos</text><text x="440" y="184" text-anchor="end" class="d-c">$120.000</text><rect x="60" y="204" width="400" height="38" rx="8" fill="#1B1B1B"/><rect class="d-flash" x="60" y="204" width="400" height="38" rx="8" fill="#D4AF37" opacity="0"/><text x="80" y="228" class="d-c">102</text><text x="150" y="228" class="d-c">Teclado</text><text x="440" y="228" text-anchor="end" class="d-c d-old">$85.000</text><text x="440" y="228" text-anchor="end" class="d-c d-new" style="fill:#F3DE9A;font-weight:700">$79.000</text><rect x="60" y="248" width="400" height="38" rx="8" fill="#1B1B1B"/><text x="80" y="272" class="d-c">103</text><text x="150" y="272" class="d-c">Mouse</text><text x="440" y="272" text-anchor="end" class="d-c">$45.000</text><rect x="60" y="292" width="400" height="38" rx="8" fill="#1B1B1B"/><text x="80" y="316" class="d-c">104</text><text x="150" y="316" class="d-c">Monitor</text><text x="440" y="316" text-anchor="end" class="d-c">$690.000</text><g class="d-bolt"><circle cx="490" cy="223" r="20" fill="#D4AF37"/><path d="M493 209 l-11 16 h9 l-3 13 l12 -17 h-9 z" fill="#0A0A0A"/></g><circle cx="690" cy="112" r="24" fill="none" stroke="#D4AF37" stroke-width="2"/><line x1="690" y1="112" x2="690" y2="98" stroke="#F3DE9A" stroke-width="2.5" stroke-linecap="round" class="d-hand"/><circle cx="690" cy="112" r="3" fill="#D4AF37"/><text x="652" y="117" text-anchor="end" class="d-t">Evento semanal</text><rect x="530" y="160" width="212" height="162" rx="12" fill="#1B1B1B" stroke="#3A3220"/><text x="548" y="188" class="d-h">auditoria_precios</text><rect x="548" y="204" width="176" height="8" rx="4" fill="#2A2A2A"/><rect x="548" y="222" width="140" height="8" rx="4" fill="#2A2A2A"/><g class="d-log"><rect x="544" y="240" width="184" height="70" rx="8" fill="#211D12" stroke="#D4AF37" stroke-opacity=".6"/><text x="556" y="264" class="d-c" style="font-size:13px">Teclado</text><text x="556" y="284" class="d-t" style="font-size:12px">$85.000 a $79.000</text><text x="556" y="301" class="d-t" style="font-size:12px">por trigger</text></g><path d="M716 350 l14 6 v10 c0 8 -6 13 -14 16 c-8 -3 -14 -8 -14 -16 v-10 z" transform="translate(0,-8)" fill="none" stroke="#D4AF37" stroke-width="2"/><text x="694" y="360" text-anchor="end" class="d-t">8 roles con permisos</text>
+</svg></div><!--/preview-->
+        <div class="top">
+          <div><span class="tag">Datos</span><h3>Base de datos para e&#8209;commerce</h3></div>
+          <div class="stat"><b class="gold-text" data-count="30">0</b><small>objetos SQL</small></div>
+        </div>
+        <p class="desc">Base de datos que automatiza reglas de negocio y protege la información sin depender de la aplicación.</p>
+        <ul class="details">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><div><b>Problema: </b><span>una tienda en línea necesita datos consistentes, auditables y protegidos.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg><div><b>Solución: </b><span>auditoría de precios, validación de stock, niveles de clientes, promociones y reportes semanales automáticos.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><div><b>Mi rol: </b><span>implementé 10 triggers, 10 funciones, 10 eventos y un modelo de seguridad con 8 roles y su script de pruebas.</span></div></li>
+        </ul>
+        <ul class="chips"><li>MySQL 8</li><li>Triggers</li><li>Eventos</li><li>Roles y privilegios</li></ul>
+        <div class="links"><a href="https://github.com/MiguelFonck/Proyecto-MYSQL" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Ver código</a></div>
+      </div></article>
+    </div>
+
+    <h3 class="others-title reveal">Otros proyectos</h3>
+    <div class="others">
+      <a class="mini reveal" href="https://github.com/MiguelFonck/Proyecto_Python_FoncecaMiguel" target="_blank" rel="noopener">
+        <div class="ico"><img src="assets/icons/python.png" alt=""></div>
+        <div><b>Simulador de gastos diarios</b><p>Registra gastos y genera reportes diarios, semanales y mensuales en JSON.</p></div>
+      </a>
+      <a class="mini reveal" style="--d:.12s" href="https://github.com/MiguelFonck/Star-Wars--API" target="_blank" rel="noopener">
+        <div class="ico"><img src="assets/icons/javascript.png" alt=""></div>
+        <div><b>Explorador de Star Wars</b><p>Consume una API pública con fetch y async/await y filtra naves por fabricante.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>Stack tecnológico</h2>
+      <span class="bar"></span>
+      <p>Las herramientas con las que construí los proyectos de esta página.</p>
+    </div>
+    <div class="stack-groups">
+      <div class="group reveal"><h3>Backend</h3><ul class="logos"><li><div class="coin"><img src="assets/icons/java.png" alt=""></div><span>Java</span></li><li><div class="coin"><img src="assets/icons/python.png" alt=""></div><span>Python</span></li><li><div class="coin"><img src="assets/icons/maven.svg" alt=""></div><span>Maven</span></li></ul></div>
+      <div class="group reveal" style="--d:.1s"><h3>Frontend</h3><ul class="logos"><li><div class="coin"><img src="assets/icons/html5.png" alt=""></div><span>HTML5</span></li><li><div class="coin"><img src="assets/icons/css3.png" alt=""></div><span>CSS3</span></li><li><div class="coin"><img src="assets/icons/javascript.png" alt=""></div><span>JavaScript</span></li></ul></div>
+      <div class="group reveal"><h3>Bases de datos</h3><ul class="logos"><li><div class="coin"><img src="assets/icons/mysql.svg" alt=""></div><span>MySQL</span></li><li><div class="coin"><img src="assets/icons/postgresql.svg" alt=""></div><span>PostgreSQL</span></li></ul></div>
+      <div class="group wide reveal" style="--d:.1s"><h3>Herramientas</h3><ul class="logos"><li><div class="coin"><img src="assets/icons/git-y-github.png" alt=""></div><span>Git y GitHub</span></li><li><div class="coin"><img src="assets/icons/docker.svg" alt=""></div><span>Docker</span></li><li><div class="coin"><img src="assets/icons/n8n.svg" alt=""></div><span>n8n</span></li><li><div class="coin"><img src="assets/icons/intellij.svg" alt=""></div><span>IntelliJ</span></li><li><div class="coin"><img src="assets/icons/dbeaver.svg" alt=""></div><span>DBeaver</span></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <h2>¿Tienes un proyecto o una vacante?</h2>
+      <p>Escríbeme. Respondo rápido y estoy abierto a oportunidades remotas.</p>
+      <div class="socials">
+        <a class="social" href="mailto:miguel.angelfr114@gmail.com"><span class="si gm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></span><span><small>Correo</small><b>miguel.angelfr114@gmail.com</b></span></a>
+        <a class="social" href="https://www.linkedin.com/in/miguel-angel-fonceca-rojas-051710409/" target="_blank" rel="noopener"><span class="si li"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#0076b2" d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3z"/><path fill="#fff" d="M21.06 48.73h18.11V107H21.06zm9.06-29a10.5 10.5 0 11-10.5 10.49 10.5 10.5 0 0110.5-10.49M50.53 48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75v32H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53z"/></svg></span><span><small>LinkedIn</small><b>Miguel Ángel Fonceca Rojas</b></span></a>
+        <a class="social" href="https://github.com/MiguelFonck" target="_blank" rel="noopener"><span class="si gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span><span><small>GitHub</small><b>MiguelFonck</b></span></a>
+      </div>
+      <button class="copy" data-copy="miguel.angelfr114@gmail.com">Copiar correo</button>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="y"></span> Miguel Fonceca. Hecho con HTML, CSS y JavaScript.</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
